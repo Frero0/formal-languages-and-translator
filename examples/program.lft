@@ -1,0 +1,8 @@
+read(a,b);
+for (x:=0; <> a b) do
+    if (> a b) assign [ - a b to a ]
+    else assign [ - b a to b ]
+    end;
+print(a,b,100);
+assign[20 to b, c, d ];
+print(+(b,c,d), 303)//end

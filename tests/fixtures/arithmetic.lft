@@ -1,0 +1,2 @@
+assign[+(2,3,4) to sum][*(2,3,4) to product][/ 20 5 to quotient][- product quotient to difference];
+print(sum,product,quotient,difference)

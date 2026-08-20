@@ -1,0 +1,4 @@
+assign[5 to a][3 to b];
+if (&& > a b ! == b 0) print(1) else print(0) end;
+if (|| < a b == a 5) print(2) else print(0) end;
+if (== a 5) print(3) end
